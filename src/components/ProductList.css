@@ -1,0 +1,104 @@
+.product-list {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.product-list h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #2d5a27;
+}
+
+.category-filter {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.category-btn {
+  padding: 0.5rem 1rem;
+  border: 2px solid #4a7c59;
+  background: white;
+  color: #4a7c59;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.category-btn.active,
+.category-btn:hover {
+  background: #4a7c59;
+  color: white;
+}
+
+.plants-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.plant-card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 1.5rem;
+  text-align: center;
+  background: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.plant-card:hover {
+  transform: translateY(-5px);
+}
+
+.plant-image {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.plant-card h3 {
+  color: #2d5a27;
+  margin-bottom: 0.5rem;
+}
+
+.plant-category {
+  color: #666;
+  font-style: italic;
+  margin-bottom: 0.5rem;
+}
+
+.plant-price {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #2d5a27;
+  margin-bottom: 1rem;
+}
+
+.plant-description {
+  color: #666;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+.add-to-cart-btn {
+  width: 100%;
+  padding: 0.75rem;
+  background: #4a7c59;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.add-to-cart-btn:hover:not(.disabled) {
+  background: #3a6547;
+}
+
+.add-to-cart-btn.disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
