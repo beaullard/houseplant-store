@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/houseplant-store/static/css/main.750127f7.css",
+    "main.js": "/houseplant-store/static/js/main.0a704502.js",
+    "static/js/453.ccb536ec.chunk.js": "/houseplant-store/static/js/453.ccb536ec.chunk.js",
+    "index.html": "/houseplant-store/index.html",
+    "main.750127f7.css.map": "/houseplant-store/static/css/main.750127f7.css.map",
+    "main.0a704502.js.map": "/houseplant-store/static/js/main.0a704502.js.map",
+    "453.ccb536ec.chunk.js.map": "/houseplant-store/static/js/453.ccb536ec.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.750127f7.css",
+    "static/js/main.0a704502.js"
+  ]
+}
